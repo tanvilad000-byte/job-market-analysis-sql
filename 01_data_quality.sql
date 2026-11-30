@@ -24,4 +24,4 @@ WHERE location IS NULL;
 -- 5. Check missing standardized salaries
 SELECT COUNT(*) AS missing_salaries
 FROM raw_job_postings
-WHERE salary_year_avg IS NULL;
+WHERE salary_yearly IS NULL;
